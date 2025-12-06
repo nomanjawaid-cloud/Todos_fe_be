@@ -7,7 +7,7 @@ import { createUserModel } from "../model/userSchema.js";
 export const sequelize = new Sequelize("todos_final", "postgres", "12345", {
   host: "localhost",
   dialect: "postgres",
-  // logging: console.log(), 
+  // logging: console.log(),
   logging: (msg) => console.log(msg),
   port: 5432,
 });

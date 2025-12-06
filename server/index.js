@@ -30,9 +30,7 @@ app.use("/auth", authRoutes); // Only auth routes
 app.use("/todos", todoRouter); // Only todo routes
 // app.use("/user", userRoutes); //- This is duplicate
 
-// Initialize database connection
 connection();
 dotenv.config();
 
-// Server Start
 app.listen(8001, () => console.log("Server listening on port 8001"));

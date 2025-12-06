@@ -26,4 +26,3 @@ export const createUserModel = (sequelize) => {
 
   return User;
 };
-
